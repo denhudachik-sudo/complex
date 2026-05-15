@@ -2,56 +2,50 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Ліси Карпат</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌲 Ліси Карпат</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 </head>
 <body>
-    <h1>🌲 Ліси Карпат</h1>
-    <p>Ласкаво просимо на сайт про природу Українських Карпат.</p>
-</body>
 
-<nav>
-    <ul>
-        <li><a href="#about">Про Карпати</a></li>
-        <li><a href="#nature">Природа</a></li>
-        <li><a href="#animals">Тварини</a></li>
-        <li><a href="#gallery">Галерея</a></li>
-    </ul>
-</nav>
-<main>
+<div class="container">
+    <header>
+        <h1>🌲 Ліси Карпат</h1>
+    </header>
 
-<section id="about">
-    <h2>Про Карпати</h2>
-    <p>
-        Карпати — це гірська система в Україні, відома своїми лісами та краєвидами.
-    </p>
-</section>
+    <div class="subheader">
+        <p>Ласкаво просимо на сайт про дику природу Українських Карпат</p>
+    </div>
+    
+    <div class="main-wrapper">
+        <aside class="image-section">
+            <div class="slideshow">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Carpathian_forest.jpg" alt="Карпатський ліс">
+            </div>
+            <p><strong>Краєвиди гір</strong></p>
+        </aside>
+        
+        <main class="content-section">
+            <nav class="menu">
+                <ul>
+                    <li><a href="#">Про Карпати</a></li>
+                    <li><a href="#">Природа</a></li>
+                    <li><a href="#">Тварини</a></li>
+                </ul>
+            </nav>
+            
+            <div class="main-content">
+                <h2>Про природу</h2>
+                <p>Тут ростуть букові, смерекові та ялицеві ліси. Карпати — це домівка для бурого ведмедя, рисі та благородного оленя.</p>
+            </div>
+        </main>
+    </div>
 
-<section id="nature">
-    <h2>Природа</h2>
-    <p>
-        Тут ростуть букові, смерекові та ялицеві ліси, багато рідкісних рослин.
-    </p>
-</section>
-<section id="animals">
-    <h2>Тварини</h2>
-    <ul>
-        <li>Ведмідь бурий</li>
-        <li>Рись</li>
-        <li>Олень благородний</li>
-        <li>Кабан</li>
-    </ul>
-</section>
-<section id="gallery">
-    <h2>Галерея</h2>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Carpathian_forest.jpg" width="300">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Carpathian_mountains_view.jpg" width="300">
-</section>
-
-</main>
-
-<footer>
-    <p>© 2026 Ліси Карпат | Створено для навчального проєкту</p>
-</footer>
+    <footer>
+        <p>© 2026 Ліси Карпат | Створено для навчального проєкту</p>
+    </footer>
+</div>
 
 </body>
 </html>
