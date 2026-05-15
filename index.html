@@ -3,47 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ліси Карпат</title>
+    <title>Карпатські Мандри — Говерла та Петрос</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="mountain-theme">
 
-<div class="container">
-    <header class="header">
-        <h1>🌲 Ліси Карпат</h1>
-    </header>
-
-    <div class="subheader">
-        <p>Ласкаво просимо на сайт про дику природу Українських Карпат</p>
-    </div>
-    
-    <div class="main-layout">
+<div class="main-frame"> <div class="layout-grid">
         <aside class="left-column">
-            <div class="image-box">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Carpathian_forest.jpg" alt="Карпати">
-                <p>Краєвиди гір</p>
+            <header class="block header-block">
+                <h1>Карпати</h1>
+            </header>
+            
+            <div class="block subheader-block">
+                <p>Краса дикої природи</p>
             </div>
             
-            <nav class="menu-box">
-                <h3>Меню</h3>
-                <ul>
-                    <li><a href="#">Про Карпати</a></li>
-                    <li><a href="#">Природа</a></li>
-                    <li><a href="#">Тварини</a></li>
-                </ul>
-            </nav>
+            <div class="block image-container">
+                <img src="mountains.jpg" alt="Краєвид Карпат" class="featured-img">
+            </div>
         </aside>
-        
-        <main class="main-content">
-            <h2>Про природу</h2>
-            <p>Тут ростуть букові, смерекові та ялицеві ліси. Карпати — це домівка для багатьох видів тварин, включаючи бурого ведмедя, рись та благородного оленя. Гірська система відома своїми пралісами, які охороняються ЮНЕСКО.</p>
-        </main>
+
+        <section class="right-column">
+            <nav class="block menu-block">
+                <a href="#">Маршрути</a>
+                <a href="#">Екскурсії</a>
+                <button id="themeSwitcher">Нічні Гори</button>
+            </nav>
+            
+            <main class="block main-content">
+                <h2>Легенди Чорногори</h2>
+                <p>Карпати — це не просто гори, це серце України. Тут кожен камінь має свою історію, а кожен потік — свою пісню.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-item"><strong>Говерла:</strong> 2061 м</div>
+                    <div class="stat-item"><strong>Петрос:</strong> 2020 м</div>
+                </div>
+
+                <div class="telegram-cta">
+                    <p>Бажаєте замовити тур?</p>
+                    <a href="https://t.me/your_bot" class="tg-btn">Написати в Telegram</a>
+                </div>
+            </main>
+        </section>
     </div>
 
-    <footer class="footer">
-        <p>© 2026 Ліси Карпат | Створено для навчального проєкту</p>
+    <footer class="block footer-block">
+        <p>© 2026 Карпатські мандри | Створено з любов'ю до гір</p>
     </footer>
 </div>
 
+<script src="script.js"></script>
 </body>
 </html>
